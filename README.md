@@ -1,16 +1,23 @@
-## Hi there 👋
+# Привет, я Милана 🌸
 
-<!--
-**milqaqq228/milqaqq228** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студентка веб-дизайнер из России
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Обо мне
+
+Я студентка 3 курса по направлению "Веб-дизайн"
+
+---
+
+### 🌸 Технологии
+
+Вот те языки, с которыми мне доводилось работать:
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+---
+<div align="center">
+  <img src="https://i.pinimg.com/236x/89/7e/86/897e867c227c2aef4b12583d4b0bb6da.jpg" width="235" height="322" style="border-radius: 50%;">
